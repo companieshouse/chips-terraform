@@ -124,3 +124,5 @@ alarm_topic_name_ooh   = "Phonecall_Alerts"
 
 # Inspector scan policy toggle
 enable_inspector_scanning_policy = true
+
+goldengate_migration = true
