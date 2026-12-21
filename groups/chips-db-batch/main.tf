@@ -4,11 +4,19 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = ">= 0.3, < 6.0"
+      version = "3.76.1"
     }
     vault = {
       source  = "hashicorp/vault"
-      version = ">= 2.0.0, < 5.0"
+      version = "5.14.0"
+    }
+    null = {
+      source  = "hashicorp/null"
+      version = "3.3.2"
+    }
+    template = {
+      source  = "hashicorp/template"
+      version = "2.2.0"
     }
   }
   backend "s3" {}
